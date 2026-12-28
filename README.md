@@ -98,10 +98,10 @@
 ## 🤝 Connect With Me
 
 <p align="left">
-  <a href="linkedin.com/in/yash639740/">
+  <a href="www.linkedin.com/in/yash639740/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
   </a>
-  <a href="mailto:yash639740@gmail.com">
+  <a href="yash639740@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
   </a>
 </p>
