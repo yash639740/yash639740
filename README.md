@@ -61,7 +61,7 @@
 - Description of your project.
 - Technologies: Java, Spring Boot, Angular, MySQL.
 
-🔗 [View Project](YOUR_PROJECT_URL)
+🔗 [View Project](https://github.com/yash639740/authify-fullstack-project)
 
 ### 3. TimeCraft (E-Commerce System)
 - Description of your project.
