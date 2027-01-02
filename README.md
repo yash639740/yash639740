@@ -55,7 +55,7 @@
 - Implemented REST APIs and database integration.
 - Added authentication and authorization.
 
-🔗 [View Project](YOUR_PROJECT_URL)
+🔗 [View Project](https://github.com/yash639740/doctor-appointment-management)
 
 ### 2. Blog Application System
 - Description of your project.
